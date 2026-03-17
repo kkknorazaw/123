@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth scroll-pt-[50px]">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UGENOV | Global Digital Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face {
+            font-family: 'Balenciaga-Standard';
+            src: local('Helvetica Neue'), local('Helvetica'), local('Arial'), sans-serif;
+        }
+        body {
+            font-family: 'Balenciaga-Standard', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            -webkit-font-smoothing: antialiased;
+            text-transform: uppercase;
+        }
+        ::-webkit-scrollbar { display: none; }
+        
+        /* 粗野主义边框 - 确保边框计算包含在宽度内 */
+        *, *::before, *::after { box-sizing: border-box; }
+        .b-border { border: 1px solid #000; }
+        .b-border-b { border-bottom: 1px solid #000; }
+        .b-border-t { border-top: 1px solid #000; }
+        .b-border-r { border-right: 1px solid #000; }
+        .b-border-l { border-left: 1px solid #000; }
+
+        /* 图片交互 */
+        .img-hover img { transition: filter 0.3s ease; filter: grayscale(20%); }
+        .img-hover:hover img { filter: grayscale(100%); }
+
+        /* 跑马灯 */
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden text-[12px] md:text-[14px] tracking-widest font-medium break-words mt-[50px]">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white b-border-b flex justify-between h-[50px]">
+        <div class="flex items-center justify-between px-4 w-full md:w-1/4 h-full md:b-border-r">
+            <a href="#" class="font-bold text-base md:text-lg tracking-[0.3em]">UGENOV</a>
+            <button class="md:hidden lang-toggle hover:bg-black hover:text-white px-2 py-1 b-border text-[10px]">EN / 中文</button>
+        </div>
+
+        <div class="hidden md:flex flex-1 divide-x divide-black h-full">
+            <a href="#services" class="flex-1 flex items-center justify-center hover:bg-black hover:text-white" data-en="SERVICES" data-zh="核心服务">核心服务</a>
+            <a href="#works" class="flex-1 flex items-center justify-center hover:bg-black hover:text-white" data-en="WORKS" data-zh="精选案例">精选案例</a>
+            <a href="#about" class="flex-1 flex items-center justify-center hover:bg-black hover:text-white" data-en="AGENCY" data-zh="关于我们">关于我们</a>
+        </div>
+
+        <div class="hidden md:flex items-center divide-x divide-black h-full">
+            <button class="lang-toggle px-6 h-full hover:bg-black hover:text-white focus:outline-none">EN / 中文</button>
+            <a href="#contact" class="px-6 h-full flex items-center justify-center hover:bg-black hover:text-white" data-en="CONTACT" data-zh="联系我们">联系我们</a>
+        </div>
+    </nav>
+
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-white z-40 b-border-t flex justify-around py-3 text-[10px]">
+        <a href="#services" class="hover:underline" data-en="SERVICES" data-zh="服务">服务</a>
+        <a href="#works" class="hover:underline" data-en="WORKS" data-zh="案例">案例</a>
+        <a href="#about" class="hover:underline" data-en="AGENCY" data-zh="关于">关于</a>
+        <a href="#contact" class="hover:underline" data-en="CONTACT" data-zh="联系">联系</a>
+    </div>
+
+    <header class="min-h-[calc(100vh-50px)] w-full relative flex flex-col">
+        <div class="flex-1 w-full p-4 md:p-8 flex flex-col">
+            <div class="flex-1 relative img-hover overflow-hidden b-border min-h-[400px]">
+                <img src="https://images.unsplash.com/photo-1600096194534-95cf5ece04cf?q=80&w=2000&auto=format&fit=crop" alt="Hero Image" class="absolute inset-0 w-full h-full object-cover">
+                <div class="absolute inset-0 flex flex-col items-center justify-center mix-blend-difference text-white pointer-events-none p-4 text-center">
+                    <h1 class="text-5xl md:text-8xl lg:text-9xl font-bold tracking-tighter leading-none">UGENOV</h1>
+                    <p class="mt-6 text-xs md:text-xl tracking-[0.4em] md:tracking-[0.5em] uppercase" data-en="DIGITAL DOMINANCE" data-zh="数字领域的绝对统治力">数字领域的绝对统治力</p>
+                </div>
+            </div>
+        </div>
+        <div class="w-full overflow-hidden b-border-y bg-white py-2 whitespace-nowrap mt-auto">
+            <div class="animate-marquee">
+                <span class="mx-4">GLOBAL MARKETING</span> •
+                <span class="mx-4">VISUAL PRODUCTION</span> •
+                <span class="mx-4">SOCIAL STRATEGY</span> •
+                <span class="mx-4">GLOBAL MARKETING</span> •
+                <span class="mx-4">VISUAL PRODUCTION</span> •
+                <span class="mx-4">SOCIAL STRATEGY</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="p-6 md:p-12 flex flex-col md:flex-row gap-8 b-border-b w-full">
+        <div class="md:w-1/4 font-bold text-gray-500 whitespace-nowrap" data-en="MANIFESTO_" data-zh="品牌宣言_">品牌宣言_</div>
+        <div class="md:w-3/4 max-w-5xl text-xl md:text-3xl lg:text-4xl leading-snug font-bold" style="text-transform: none;">
+            <span class="lang-text" 
+                  data-en="We reject mediocre marketing. UGENOV is a strategic partner for avant-garde brands, building cultural impact and visual supremacy across global and local digital ecosystems." 
+                  data-zh="我们拒绝平庸的营销噪音。UGENOV 是先锋品牌的战略合伙人，致力于在全球与本土的数字生态中，建立无可替代的文化影响力与视觉霸权。">
+                我们拒绝平庸的营销噪音。UGENOV 是先锋品牌的战略合伙人，致力于在全球与本土的数字生态中，建立无可替代的文化影响力与视觉霸权。
+            </span>
+        </div>
+    </section>
+
+    <main id="services" class="w-full b-border-b">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 w-full">
+            <div class="group flex flex-col b-border-b lg:b-border-b-0 md:b-border-r p-6 img-hover h-full">
+                <div class="flex justify-between items-start mb-8">
+                    <span class="text-gray-400">01</span>
+                    <span class="w-3 h-3 bg-black rounded-full group-hover:scale-150 transition-transform"></span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-base md:text-lg mb-2 uppercase" data-en="GLOBAL INFLUENCER PR" data-zh="全球意见领袖营销">全球意见领袖营销</h3>
+                    <p class="text-gray-500 text-xs mb-6 uppercase" data-en="INSTAGRAM / TIKTOK / YOUTUBE" data-zh="Instagram / TikTok">Instagram / TikTok</p>
+                </div>
+                <div class="aspect-square w-full bg-gray-100 overflow-hidden b-border mt-auto">
+                    <img src="https://images.unsplash.com/photo-1617013978580-0a58145781a8?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="group flex flex-col b-border-b lg:b-border-b-0 lg:b-border-r p-6 img-hover h-full">
+                <div class="flex justify-between items-start mb-8">
+                    <span class="text-gray-400">02</span>
+                    <span class="w-3 h-3 bg-black rounded-full group-hover:scale-150 transition-transform"></span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-base md:text-lg mb-2 uppercase" data-en="OMNICHANNEL STRATEGY" data-zh="全域社媒内容策略">全域社媒内容策略</h3>
+                    <p class="text-gray-500 text-xs mb-6 uppercase" data-en="WECHAT / XIAOHONGSHU" data-zh="微信公众号 / 小红书图文构建">微信公众号 / 小红书图文构建</p>
+                </div>
+                <div class="aspect-square w-full bg-gray-100 overflow-hidden b-border mt-auto">
+                    <img src="https://images.unsplash.com/photo-1550614000-4b95dd26ccae?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="group flex flex-col b-border-b md:b-border-b-0 md:b-border-r p-6 img-hover h-full">
+                <div class="flex justify-between items-start mb-8">
+                    <span class="text-gray-400">03</span>
+                    <span class="w-3 h-3 bg-black rounded-full group-hover:scale-150 transition-transform"></span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-base md:text-lg mb-2 uppercase" data-en="VISUAL & VIDEO PRODUCTION" data-zh="高级视觉与视频制作">高级视觉与短视频制作</h3>
+                    <p class="text-gray-500 text-xs mb-6 uppercase" data-en="EDITORIAL / REELS / AI-DRIVEN" data-zh="品牌大片 / 短视频脚本 / AI">品牌大片 / 短视频脚本策划 / AI工作流</p>
+                </div>
+                <div class="aspect-square w-full bg-gray-100 overflow-hidden b-border mt-auto">
+                    <img src="https://images.unsplash.com/photo-1606553255146-519b4b07fb1c?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="group flex flex-col p-6 img-hover h-full">
+                <div class="flex justify-between items-start mb-8">
+                    <span class="text-gray-400">04</span>
+                    <span class="w-3 h-3 bg-black rounded-full group-hover:scale-150 transition-transform"></span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-bold text-base md:text-lg mb-2 uppercase" data-en="PERFORMANCE MEDIA" data-zh="精准流量与广告投放">精准流量与广告投放</h3>
+                    <p class="text-gray-500 text-xs mb-6 uppercase" data-en="META ADS / DATA ANALYTICS" data-zh="海外广告投放 / 转化率优化">海外广告投放 / 转化率优化</p>
+                </div>
+                <div class="aspect-square w-full bg-gray-100 overflow-hidden b-border mt-auto">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="works" class="w-full">
+        <div class="px-6 py-8 md:px-12 md:py-16 b-border-b bg-black text-white flex justify-between items-center">
+            <h2 class="text-2xl md:text-4xl lg:text-5xl font-bold uppercase" data-en="SELECTED ARCHIVES_" data-zh="精选案例档案_">精选案例档案_</h2>
+            <a href="#" class="b-border border-white px-4 py-2 hover:bg-white hover:text-black transition-colors text-xs whitespace-nowrap ml-4" data-en="VIEW ALL" data-zh="查看全部">查看全部</a>
+        </div>
+        
+        <div class="flex flex-col w-full">
+            <a href="#" class="flex flex-col md:flex-row group b-border-b img-hover">
+                <div class="md:w-5/12 p-4 md:p-6 b-border-b md:b-border-b-0 md:b-border-r">
+                    <div class="aspect-video w-full bg-gray-200 overflow-hidden b-border">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-7/12 p-6 md:p-10 flex flex-col justify-center group-hover:bg-gray-50 transition-colors">
+                    <div class="text-gray-400 text-xs mb-3 uppercase" data-en="FASHION CAMPAIGN" data-zh="时尚品牌战役">时尚品牌战役</div>
+                    <h3 class="text-xl md:text-3xl lg:text-4xl font-bold mb-4 uppercase leading-tight" data-en="AVANT-GARDE BRAND GLOBAL LAUNCH" data-zh="某先锋设计师品牌全球首发">某先锋设计师品牌全球首发</h3>
+                    <p class="text-gray-500 text-xs md:text-sm uppercase" data-en="12M+ IMPRESSIONS / 50+ INFLUENCERS" data-zh="1200万+ 曝光 / 50+ 合作博主">1200万+ 曝光 / 50+ 合作博主</p>
+                </div>
+            </a>
+            <a href="#" class="flex flex-col md:flex-row group b-border-b img-hover">
+                <div class="md:w-5/12 p-4 md:p-6 b-border-b md:b-border-b-0 md:b-border-r">
+                    <div class="aspect-video w-full bg-gray-200 overflow-hidden b-border">
+                        <img src="https://images.unsplash.com/photo-1599643478524-fb66f70d00ea?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-7/12 p-6 md:p-10 flex flex-col justify-center group-hover:bg-gray-50 transition-colors">
+                    <div class="text-gray-400 text-xs mb-3 uppercase" data-en="JEWELRY E-COMMERCE" data-zh="珠宝电商增长">珠宝电商增长</div>
+                    <h3 class="text-xl md:text-3xl lg:text-4xl font-bold mb-4 uppercase leading-tight" data-en="HIGH-END JEWELRY ROI SCALING" data-zh="高端小众珠宝 ROAS 爆发式增长">高端小众珠宝 ROAS 爆发式增长</h3>
+                    <p class="text-gray-500 text-xs md:text-sm uppercase" data-en="300% ROI INCREASE / META ADS" data-zh="300% 投资回报率提升 / 社交媒体广告">300% 投资回报率提升 / 社交媒体广告</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="grid grid-cols-2 lg:grid-cols-4 w-full b-border-b">
+        <div class="p-6 md:p-8 flex flex-col justify-center b-border-b lg:b-border-b-0 b-border-r">
+            <div class="text-3xl md:text-5xl font-bold mb-2 break-all">50M+</div>
+            <div class="text-gray-500 text-xs uppercase" data-en="ENGAGEMENTS" data-zh="社交媒体总互动">社交媒体总互动</div>
+        </div>
+        <div class="p-6 md:p-8 flex flex-col justify-center b-border-b lg:b-border-b-0 lg:b-border-r">
+            <div class="text-3xl md:text-5xl font-bold mb-2 break-all">30+</div>
+            <div class="text-gray-500 text-xs uppercase" data-en="GLOBAL MARKETS" data-zh="覆盖全球市场">覆盖全球市场</div>
+        </div>
+        <div class="p-6 md:p-8 flex flex-col justify-center b-border-r">
+            <div class="text-3xl md:text-5xl font-bold mb-2 break-all">400+</div>
+            <div class="text-gray-500 text-xs uppercase" data-en="KOL NETWORK" data-zh="深度合作博主">深度合作博主</div>
+        </div>
+        <div class="p-6 md:p-8 flex flex-col justify-center">
+            <div class="text-3xl md:text-5xl font-bold mb-2 break-all">4.5X</div>
+            <div class="text-gray-500 text-xs uppercase" data-en="AVG ROAS" data-zh="平均广告回报率">平均广告回报率</div>
+        </div>
+    </section>
+
+    <section class="p-6 md:p-12 b-border-b">
+        <div class="mb-8 font-bold text-gray-500 uppercase" data-en="NETWORK_" data-zh="合作网络_">合作网络_</div>
+        <div class="flex flex-wrap gap-x-6 gap-y-4 md:gap-x-12 md:gap-y-6 text-xl md:text-3xl lg:text-4xl font-bold text-gray-300">
+            <span class="hover:text-black cursor-crosshair transition-colors">VOGUE</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">HYPEBEAST</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">FARFETCH</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">LVMH</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">SSENSE</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">GQ</span>
+            <span class="hover:text-black cursor-crosshair transition-colors">HIGHSNOBIETY</span>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-black text-white pb-12 md:pb-0">
+        <div class="grid grid-cols-1 md:grid-cols-2">
+            <div class="p-6 md:p-12 b-border-b border-white/20 md:b-border-b-0 md:border-r">
+                <h4 class="font-bold text-xl md:text-2xl mb-8 uppercase" data-en="INITIATE PROJECT_" data-zh="启动项目_">启动项目_</h4>
+                <div class="flex flex-col space-y-4">
+                    <input type="text" placeholder="COMPANY NAME" class="w-full p-4 outline-none uppercase bg-transparent b-border border-white/50 focus:border-white transition-colors text-sm">
+                    <input type="email" placeholder="EMAIL ADDRESS" class="w-full p-4 outline-none uppercase bg-transparent b-border border-white/50 focus:border-white transition-colors text-sm">
+                    <button class="p-4 bg-white text-black font-bold hover:bg-gray-200 transition-colors uppercase text-sm" data-en="SUBMIT INQUIRY" data-zh="发送合作意向">发送合作意向</button>
+                </div>
+            </div>
+            <div class="p-6 md:p-12 flex flex-col justify-between min-h-[300px]">
+                <div class="flex flex-col sm:flex-row justify-between md:justify-end gap-8 md:gap-12 mb-12">
+                    <div class="flex flex-col gap-4 text-sm">
+                        <a href="#" class="hover:underline">INSTAGRAM</a>
+                        <a href="#" class="hover:underline">XIAOHONGSHU</a>
+                        <a href="#" class="hover:underline">WECHAT</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-sm">
+                        <a href="#" class="hover:underline uppercase" data-en="HQ: SHANGHAI" data-zh="总部：上海">总部：上海</a>
+                        <a href="mailto:hello@ugenov.com" class="hover:underline break-all">HELLO@UGENOV.COM</a>
+                    </div>
+                </div>
+                <div class="text-right text-gray-500 flex justify-between text-xs mt-auto pt-8 border-t border-white/20">
+                    <span>UGENOV DIGITAL</span>
+                    <span>© 2026</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            let currentLang = 'zh'; 
+            const toggleBtns = document.querySelectorAll('.lang-toggle');
+            const translatableElements = document.querySelectorAll('[data-en]');
+            const textElements = document.querySelectorAll('.lang-text');
+
+            function updateLanguage() {
+                translatableElements.forEach(el => {
+                    el.textContent = el.getAttribute(`data-${currentLang}`);
+                });
+                textElements.forEach(el => {
+                    el.innerHTML = el.getAttribute(`data-${currentLang}`);
+                });
+            }
+
+            updateLanguage();
+
+            toggleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    currentLang = currentLang === 'zh' ? 'en' : 'zh';
+                    updateLanguage();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
